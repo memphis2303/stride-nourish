@@ -1,0 +1,1184 @@
+[
+  {
+    "name": "Lemon chicken power bowl",
+    "tag": "Protein-focused",
+    "type": "protein",
+    "diet": "omnivore",
+    "time": 30,
+    "protein": 53,
+    "carbs": 47,
+    "fat": 15,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "150 g boneless chicken breast",
+      "\u00bd cup cooked quinoa",
+      "1 cup broccoli",
+      "\u00bd red pepper",
+      "1 tbsp olive oil",
+      "\u00bd lemon, juiced"
+    ],
+    "steps": [
+      "Cook quinoa according to its package.",
+      "Dice chicken and saut\u00e9 in half the oil until the thickest pieces reach 74\u00b0C.",
+      "Steam broccoli and slice pepper. Assemble the bowl with chicken and quinoa.",
+      "Dress with remaining oil and lemon; season to taste."
+    ],
+    "kcal": 535,
+    "photo": 0,
+    "img": 0
+  },
+  {
+    "name": "Chickpea & sweet potato bowl",
+    "tag": "Plant-based",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 35,
+    "protein": 18,
+    "carbs": 70,
+    "fat": 15,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "ingredients": [
+      "1 small sweet potato, cubed",
+      "\u00be cup canned chickpeas, drained",
+      "2 cups baby spinach",
+      "1 tbsp tahini (sesame paste)",
+      "1 tsp olive oil",
+      "\u00bd lemon, juiced"
+    ],
+    "steps": [
+      "Heat oven to 220\u00b0C. Toss potato and chickpeas with oil and a pinch of paprika.",
+      "Roast 25\u201330 minutes until potato is tender, turning halfway.",
+      "Mix tahini, lemon and water to make a dressing.",
+      "Serve over spinach with the dressing."
+    ],
+    "kcal": 487,
+    "photo": 1,
+    "img": 1
+  },
+  {
+    "name": "Berry overnight oats",
+    "tag": "Plant-based breakfast",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 5,
+    "protein": 17,
+    "carbs": 51,
+    "fat": 18,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "soy",
+      "peanut",
+      "gluten"
+    ],
+    "ingredients": [
+      "\u00bd cup rolled oats (use certified gluten-free oats if needed)",
+      "\u00be cup fortified soy milk",
+      "1 tbsp chia seeds",
+      "\u00bd cup berries",
+      "1 tbsp peanut butter"
+    ],
+    "steps": [
+      "Mix oats, soy milk and chia in a covered container.",
+      "Refrigerate overnight, or at least 4 hours.",
+      "Top with berries and peanut butter. Keep refrigerated and enjoy within 2 days."
+    ],
+    "kcal": 434,
+    "photo": 2,
+    "img": 2
+  },
+  {
+    "name": "Salmon & herby rice",
+    "tag": "Protein-focused",
+    "type": "protein",
+    "diet": "pescatarian",
+    "time": 25,
+    "protein": 39,
+    "carbs": 46,
+    "fat": 25,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      "150 g salmon fillet",
+      "\u00be cup cooked brown rice",
+      "1 cup green beans",
+      "1 tsp olive oil",
+      "\u00bd lemon",
+      "1 tbsp chopped parsley"
+    ],
+    "steps": [
+      "Cook rice following package instructions.",
+      "Brush salmon with oil and bake at 200\u00b0C until it reaches 70\u00b0C, approximately 12\u201315 minutes depending on thickness.",
+      "Steam beans until tender.",
+      "Serve with rice, lemon and parsley."
+    ],
+    "kcal": 565,
+    "photo": 3,
+    "img": 3
+  },
+  {
+    "name": "Black bean avocado wrap",
+    "tag": "Plant-based",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 15,
+    "protein": 19,
+    "carbs": 76,
+    "fat": 15,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "ingredients": [
+      "1 large wholegrain tortilla (wheat)",
+      "\u00be cup black beans, drained",
+      "\u00bc avocado",
+      "\u00bd cup shredded cabbage",
+      "2 tbsp plain tomato salsa",
+      "1 tbsp lime juice"
+    ],
+    "steps": [
+      "Warm beans in a small pan with a splash of water.",
+      "Mash avocado with lime and spread on tortilla.",
+      "Add beans, cabbage and salsa.",
+      "Fold sides inward and roll tightly."
+    ],
+    "kcal": 515,
+    "photo": 4,
+    "img": 4
+  },
+  {
+    "name": "Greek yogurt crunch bowl",
+    "tag": "Protein-focused breakfast",
+    "type": "protein",
+    "diet": "vegetarian",
+    "time": 5,
+    "protein": 29,
+    "carbs": 48,
+    "fat": 10,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "milk",
+      "wheat",
+      "gluten",
+      "treeNut"
+    ],
+    "ingredients": [
+      "1 cup plain Greek yogurt",
+      "\u00bd cup berries",
+      "\u00bc cup wheat-and-almond granola",
+      "1 tbsp pumpkin seeds"
+    ],
+    "steps": [
+      "Spoon yogurt into a bowl.",
+      "Add berries, granola and seeds.",
+      "Serve immediately to keep the granola crisp."
+    ],
+    "kcal": 398,
+    "photo": 5,
+    "img": 5
+  },
+  {
+    "name": "Golden tofu & rice bowl",
+    "tag": "Plant-based protein",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 25,
+    "protein": 27,
+    "carbs": 58,
+    "fat": 19,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "ingredients": [
+      "150 g firm tofu, drained",
+      "\u00be cup cooked brown rice",
+      "1 cup broccoli",
+      "\u00bd cup sliced carrots",
+      "2 tsp olive oil",
+      "1 tbsp lemon juice"
+    ],
+    "steps": [
+      "Cook rice following package instructions.",
+      "Cube tofu and pan-fry in oil until golden and heated through.",
+      "Steam broccoli and carrots until tender.",
+      "Serve over rice with lemon juice and pepper."
+    ],
+    "kcal": 511,
+    "photo": 6,
+    "img": 6
+  },
+  {
+    "name": "Turkey & pepper rice bowl",
+    "tag": "Protein-focused",
+    "type": "protein",
+    "diet": "omnivore",
+    "time": 25,
+    "protein": 42,
+    "carbs": 58,
+    "fat": 17,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "150 g lean ground turkey",
+      "1 cup cooked brown rice",
+      "1 red bell pepper, sliced",
+      "1 tsp olive oil",
+      "\u00bd tsp plain smoked paprika",
+      "1 tbsp lime juice"
+    ],
+    "steps": [
+      "Cook rice following package directions.",
+      "Saut\u00e9 turkey in oil until it reaches 74\u00b0C, breaking it into small pieces.",
+      "Add sliced pepper and paprika; cook until the pepper softens.",
+      "Serve over rice with lime juice."
+    ],
+    "kcal": 553,
+    "photo": 7,
+    "img": 7
+  },
+  {
+    "name": "Lentil, tomato & spinach stew",
+    "tag": "Plant-based comfort",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 30,
+    "protein": 23,
+    "carbs": 81,
+    "fat": 7,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "\u00be cup cooked lentils",
+      "\u00be cup cooked brown rice",
+      "\u00bd cup plain crushed tomatoes",
+      "1 cup spinach",
+      "\u00bd onion, chopped",
+      "1 tsp olive oil",
+      "\u00bd tsp ground cumin",
+      "\u00bd cup water"
+    ],
+    "steps": [
+      "Cook rice according to its package.",
+      "Soften onion in oil for 5 minutes. Add cumin, tomatoes, water and cooked lentils.",
+      "Simmer 10 minutes, then stir in spinach until wilted.",
+      "Serve the stew with rice."
+    ],
+    "kcal": 479,
+    "photo": 8,
+    "img": 8
+  },
+  {
+    "name": "Eggs, spinach & toast",
+    "tag": "Vegetarian breakfast",
+    "type": "protein",
+    "diet": "vegetarian",
+    "time": 15,
+    "protein": 23,
+    "carbs": 40,
+    "fat": 18,
+    "slots": [
+      "breakfast"
+    ],
+    "allergens": [
+      "egg",
+      "wheat",
+      "gluten"
+    ],
+    "ingredients": [
+      "2 large eggs",
+      "2 slices wholegrain wheat bread",
+      "1 cup spinach",
+      "1 tsp olive oil",
+      "Black pepper to taste"
+    ],
+    "steps": [
+      "Toast the bread.",
+      "Saut\u00e9 spinach in half the oil until wilted.",
+      "Whisk eggs and scramble in the remaining oil until fully set.",
+      "Serve eggs and spinach with toast."
+    ],
+    "kcal": 414,
+    "photo": 9,
+    "img": 9
+  },
+  {
+    "name": "Tuna, potato & cucumber bowl",
+    "tag": "Protein-focused",
+    "type": "protein",
+    "diet": "pescatarian",
+    "time": 25,
+    "protein": 37,
+    "carbs": 55,
+    "fat": 15,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      "1 small can light tuna in water, drained (120 g)",
+      "250 g potatoes, cubed",
+      "\u00bd cucumber, chopped",
+      "1 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "1 tbsp chopped parsley"
+    ],
+    "steps": [
+      "Boil potatoes in water until tender, about 15 minutes; drain.",
+      "Combine warm potatoes, cucumber and drained tuna.",
+      "Toss with olive oil, lemon juice and parsley.",
+      "Serve immediately or chill promptly."
+    ],
+    "kcal": 503,
+    "photo": 10,
+    "img": 10
+  },
+  {
+    "name": "Apple, banana & pumpkin seeds",
+    "tag": "Plant-based snack",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 5,
+    "protein": 7,
+    "carbs": 55,
+    "fat": 10,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "1 medium apple",
+      "1 small banana",
+      "2 tbsp plain pumpkin seeds"
+    ],
+    "steps": [
+      "Wash and slice the apple.",
+      "Peel and slice the banana.",
+      "Serve the fruit with plain pumpkin seeds."
+    ],
+    "kcal": 338,
+    "photo": 11,
+    "img": 11
+  },
+  {
+    "name": "Chicken, rice & carrot soup",
+    "tag": "Simple protein meal",
+    "type": "protein",
+    "diet": "omnivore",
+    "time": 25,
+    "protein": 30,
+    "carbs": 33,
+    "fat": 5,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "100 g skinless chicken breast, diced",
+      "\u00bd cup cooked white rice",
+      "\u00bd cup chopped carrots",
+      "1\u00bd cups water",
+      "\u00bc tsp plain dried parsley"
+    ],
+    "steps": [
+      "Simmer diced chicken and carrots in water until the chicken reaches 74\u00b0C and carrots are soft.",
+      "Stir in cooked rice and parsley; heat through.",
+      "Let the soup cool to a comfortable temperature and eat slowly. Split the portion into two sittings if needed."
+    ],
+    "gentle": true,
+    "photoSet": "gentle",
+    "photo": 0,
+    "kcal": 297,
+    "img": 12
+  },
+  {
+    "name": "Soft tofu & warm rice bowl",
+    "tag": "Simple plant-based meal",
+    "type": "plant",
+    "diet": "vegan",
+    "time": 15,
+    "protein": 16,
+    "carbs": 33,
+    "fat": 8,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "ingredients": [
+      "150 g soft tofu",
+      "\u00bd cup cooked white rice",
+      "\u00bd cup cooked carrots",
+      "\u00bd cup water",
+      "1 tsp lemon juice (optional)"
+    ],
+    "steps": [
+      "Gently heat tofu with carrots and water until heated through.",
+      "Serve over warm white rice.",
+      "Use lemon only if comfortable for you; eat slowly and split the portion if needed."
+    ],
+    "gentle": true,
+    "photoSet": "gentle",
+    "photo": 1,
+    "kcal": 268,
+    "img": 13
+  },
+  {
+    "name": "Banana & plain yogurt bowl",
+    "tag": "Small protein breakfast",
+    "type": "protein",
+    "diet": "vegetarian",
+    "time": 5,
+    "protein": 18,
+    "carbs": 28,
+    "fat": 2,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": [
+      "\u00be cup plain low-fat Greek yogurt",
+      "\u00bd medium banana"
+    ],
+    "steps": [
+      "Spoon yogurt into a bowl.",
+      "Slice banana over the yogurt.",
+      "Eat slowly. Split the total into smaller sittings if a full bowl feels uncomfortable."
+    ],
+    "gentle": true,
+    "photoSet": "gentle",
+    "photo": 2,
+    "kcal": 202,
+    "img": 14
+  },
+  {
+    "name": "Poached cod, rice & soft carrots",
+    "tag": "Simple protein meal",
+    "type": "protein",
+    "diet": "pescatarian",
+    "time": 20,
+    "protein": 29,
+    "carbs": 34,
+    "fat": 2,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "ingredients": [
+      "120 g plain cod fillet",
+      "\u00bd cup cooked white rice",
+      "\u00bd cup cooked carrots",
+      "\u00bd cup water",
+      "\u00bc tsp dried parsley"
+    ],
+    "steps": [
+      "Poach cod gently in water with parsley until its thickest part reaches 70\u00b0C.",
+      "Serve with warm rice and soft cooked carrots.",
+      "Eat slowly and separate the total portion into two smaller sittings if useful."
+    ],
+    "gentle": true,
+    "photoSet": "gentle",
+    "photo": 3,
+    "kcal": 270,
+    "img": 15
+  },
+  {
+    "name": "Peanut butter banana overnight oats",
+    "diet": "vegetarian",
+    "time": 5,
+    "kcal": 500,
+    "protein": 26,
+    "carbs": 58,
+    "fat": 18,
+    "slots": [
+      "breakfast"
+    ],
+    "allergens": [
+      "milk",
+      "peanut",
+      "gluten"
+    ],
+    "ingredients": [
+      "\u00bd cup rolled oats",
+      "\u00be cup milk",
+      "\u00bd cup plain Greek yogurt",
+      "1 tbsp peanut butter",
+      "\u00bd banana, sliced",
+      "1 tsp chia seeds",
+      "Pinch of cinnamon"
+    ],
+    "steps": [
+      "Stir oats, milk, yogurt, chia and cinnamon together in a jar.",
+      "Swirl in the peanut butter and top with banana.",
+      "Seal and refrigerate overnight; eat cold within 3 days."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 16
+  },
+  {
+    "name": "Egg & veggie muffin cups",
+    "diet": "vegetarian",
+    "time": 25,
+    "kcal": 280,
+    "protein": 22,
+    "carbs": 5,
+    "fat": 19,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "egg",
+      "milk"
+    ],
+    "ingredients": [
+      "3 large eggs",
+      "\u00bd cup chopped spinach",
+      "\u00bc red pepper, diced",
+      "2 tbsp crumbled feta",
+      "Salt and pepper",
+      "Oil spray for the muffin tin"
+    ],
+    "steps": [
+      "Heat oven to 180 \u00b0C (350 \u00b0F) and grease 3 muffin cups.",
+      "Whisk eggs; stir in spinach, pepper, feta and seasoning.",
+      "Pour into cups and bake 18\u201320 minutes until set in the centre.",
+      "Cool, then refrigerate up to 4 days. Eat cold or warm for 30 seconds."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 17
+  },
+  {
+    "name": "Turkey hummus wrap",
+    "diet": "omnivore",
+    "time": 5,
+    "kcal": 325,
+    "protein": 25,
+    "carbs": 34,
+    "fat": 10,
+    "slots": [
+      "lunch"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten",
+      "sesame"
+    ],
+    "ingredients": [
+      "1 large whole-wheat tortilla",
+      "90 g sliced turkey breast",
+      "2 tbsp hummus",
+      "Handful of spinach",
+      "\u00bc cucumber, sliced into sticks",
+      "\u00bd carrot, grated"
+    ],
+    "steps": [
+      "Spread hummus over the tortilla.",
+      "Layer turkey, spinach, cucumber and carrot down the centre.",
+      "Fold in the sides, roll tightly and wrap in foil or parchment.",
+      "Keep cold; eat within 24 hours."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 18
+  },
+  {
+    "name": "Smashed chickpea pita pocket",
+    "diet": "vegan",
+    "time": 10,
+    "kcal": 480,
+    "protein": 19,
+    "carbs": 72,
+    "fat": 13,
+    "slots": [
+      "lunch"
+    ],
+    "allergens": [
+      "sesame",
+      "wheat",
+      "gluten",
+      "mustard"
+    ],
+    "ingredients": [
+      "\u00be cup canned chickpeas, rinsed",
+      "1 tbsp tahini",
+      "1 tsp Dijon mustard",
+      "\u00bd lemon, juiced",
+      "1 celery stalk, diced",
+      "1 whole-wheat pita",
+      "Lettuce leaves"
+    ],
+    "steps": [
+      "Mash chickpeas with tahini, mustard and lemon juice.",
+      "Stir in celery; season with salt and pepper.",
+      "Pack the filling separately and stuff the pita with lettuce and filling just before eating so it stays crisp."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 19
+  },
+  {
+    "name": "Chicken burrito meal-prep box",
+    "diet": "omnivore",
+    "time": 30,
+    "kcal": 500,
+    "protein": 48,
+    "carbs": 50,
+    "fat": 12,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "120 g boneless chicken breast",
+      "\u00bd cup cooked quinoa or brown rice",
+      "\u00bd cup black beans, rinsed",
+      "\u00bc cup corn",
+      "3 tbsp salsa",
+      "\u00bc avocado",
+      "Chili powder and cumin"
+    ],
+    "steps": [
+      "Season chicken with chili powder and cumin; cook until it reaches 74 \u00b0C (165 \u00b0F). Slice.",
+      "Pack quinoa, beans, corn and chicken in a lidded container.",
+      "Add salsa in a small cup; add avocado on the day you eat it with a squeeze of lime.",
+      "Refrigerate up to 4 days; eat cold or reheat until steaming."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 20
+  },
+  {
+    "name": "Salmon, rice & edamame box",
+    "diet": "pescatarian",
+    "time": 25,
+    "kcal": 470,
+    "protein": 37,
+    "carbs": 38,
+    "fat": 19,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "fish",
+      "soy"
+    ],
+    "ingredients": [
+      "110 g salmon fillet",
+      "\u2154 cup cooked brown rice",
+      "\u00bd cup shelled edamame",
+      "\u00bc cucumber, sliced",
+      "1 tsp low-sodium tamari",
+      "Sesame-free furikake or lemon wedge"
+    ],
+    "steps": [
+      "Bake salmon at 200 \u00b0C (400 \u00b0F) for 12\u201315 minutes until it flakes and reaches 63 \u00b0C (145 \u00b0F).",
+      "Cook or thaw edamame.",
+      "Pack rice, salmon, edamame and cucumber; drizzle with tamari.",
+      "Refrigerate up to 3 days; eat cold or reheat gently."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 21
+  },
+  {
+    "name": "Peanut tofu noodle jar",
+    "diet": "vegan",
+    "time": 20,
+    "kcal": 475,
+    "protein": 28,
+    "carbs": 50,
+    "fat": 18,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "soy",
+      "peanut",
+      "wheat",
+      "gluten"
+    ],
+    "ingredients": [
+      "1 cup cooked whole-wheat spaghetti or soba",
+      "100 g firm tofu, cubed",
+      "1 tbsp peanut butter",
+      "1 tsp low-sodium soy sauce",
+      "\u00bd lime, juiced",
+      "1 cup shredded cabbage and carrot",
+      "Chili flakes (optional)"
+    ],
+    "steps": [
+      "Whisk peanut butter, soy sauce, lime and 1 tbsp warm water into a sauce; put it in the bottom of a jar.",
+      "Brown tofu in a non-stick pan.",
+      "Layer noodles, tofu and vegetables on top of the sauce and seal.",
+      "Shake or stir before eating. Refrigerate up to 3 days."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 22
+  },
+  {
+    "name": "Greek yogurt berry parfait cup",
+    "diet": "vegetarian",
+    "time": 5,
+    "kcal": 310,
+    "protein": 19,
+    "carbs": 40,
+    "fat": 8,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "milk",
+      "gluten"
+    ],
+    "ingredients": [
+      "\u00be cup plain Greek yogurt",
+      "\u00bd cup mixed berries",
+      "\u00bc cup nut-free granola",
+      "1 tsp honey"
+    ],
+    "steps": [
+      "Spoon yogurt into a lidded cup and drizzle with honey.",
+      "Add berries on top.",
+      "Carry the granola in a separate small bag and sprinkle it on just before eating."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 23
+  },
+  {
+    "name": "Apple, cheese & almond snack pack",
+    "diet": "vegetarian",
+    "time": 3,
+    "kcal": 285,
+    "protein": 11,
+    "carbs": 29,
+    "fat": 14,
+    "slots": [
+      "snack"
+    ],
+    "allergens": [
+      "milk",
+      "treeNut"
+    ],
+    "ingredients": [
+      "1 apple",
+      "1 cheese string or 30 g cheddar",
+      "15 g almonds (about 12)"
+    ],
+    "steps": [
+      "Slice the apple and toss with a little lemon juice to stop browning, or pack it whole.",
+      "Pack with the cheese and almonds in a small container.",
+      "Keep the cheese cold if it will be out longer than 2 hours."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 24
+  },
+  {
+    "name": "No-bake oat energy bites",
+    "diet": "vegan",
+    "time": 15,
+    "kcal": 285,
+    "protein": 9,
+    "carbs": 33,
+    "fat": 13,
+    "slots": [
+      "snack"
+    ],
+    "allergens": [
+      "peanut",
+      "gluten"
+    ],
+    "ingredients": [
+      "\u2153 cup rolled oats",
+      "1 tbsp peanut butter",
+      "1 tsp maple syrup",
+      "1 tsp dairy-free dark chocolate chips",
+      "1 tsp ground flaxseed"
+    ],
+    "steps": [
+      "Mix everything in a bowl until it holds together; add a few drops of water if crumbly.",
+      "Roll into 2 balls.",
+      "Chill 10 minutes. Store in the fridge up to a week. One serving is 2 bites."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 25
+  },
+  {
+    "name": "Banana spinach protein smoothie",
+    "diet": "vegan",
+    "time": 5,
+    "kcal": 320,
+    "protein": 14,
+    "carbs": 37,
+    "fat": 13,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "ingredients": [
+      "1 cup unsweetened soy milk",
+      "1 frozen banana",
+      "1 large handful of spinach",
+      "2 tbsp hemp hearts",
+      "Ice as needed"
+    ],
+    "steps": [
+      "Blend everything until smooth.",
+      "Pour into a sealed bottle and keep cold.",
+      "Drink within 24 hours; shake before drinking."
+    ],
+    "type": "go",
+    "tag": "On the go",
+    "onTheGo": true,
+    "img": 26
+  },
+  {
+    "name": "Jerk chicken, rice & peas bowl",
+    "diet": "omnivore",
+    "time": 30,
+    "kcal": 539,
+    "protein": 42,
+    "carbs": 59,
+    "fat": 15,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "130 g chicken breast",
+      "\u00bd cup cooked brown rice",
+      "\u00bd cup cooked kidney beans",
+      "1 cup shredded cabbage and carrot",
+      "2 tsp olive oil",
+      "Plain allspice, thyme and paprika; lime juice"
+    ],
+    "steps": [
+      "Rub chicken with half the oil and plain spices. Cook until its thickest part reaches 74\u00b0C.",
+      "Warm rice and kidney beans together with a little water.",
+      "Toss cabbage and carrot with remaining oil and lime. Serve with sliced chicken."
+    ],
+    "img": 27,
+    "type": "protein",
+    "tag": "Protein-focused"
+  },
+  {
+    "name": "Caribbean chickpea & pumpkin curry",
+    "diet": "vegan",
+    "time": 30,
+    "kcal": 470,
+    "protein": 18,
+    "carbs": 68,
+    "fat": 14,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "\u00be cup cooked chickpeas",
+      "1 cup cubed pumpkin",
+      "\u00bd cup cooked brown rice",
+      "1 cup spinach",
+      "\u00bc cup light coconut milk",
+      "\u00bd onion; 1 tsp oil; plain cumin and turmeric"
+    ],
+    "steps": [
+      "Soften chopped onion in oil. Add pumpkin, spices and a splash of water; simmer until tender.",
+      "Add chickpeas, coconut milk and spinach; heat through.",
+      "Serve beside warm brown rice."
+    ],
+    "img": 28,
+    "type": "plant",
+    "tag": "Plant-based"
+  },
+  {
+    "name": "Shrimp & quinoa lime salad",
+    "diet": "pescatarian",
+    "time": 20,
+    "kcal": 426,
+    "protein": 35,
+    "carbs": 40,
+    "fat": 14,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "shellfish"
+    ],
+    "ingredients": [
+      "130 g peeled shrimp",
+      "\u00be cup cooked quinoa",
+      "\u00bd cucumber",
+      "\u00bd cup cherry tomatoes",
+      "2 tsp olive oil",
+      "\u00bd lime, juiced; chopped parsley"
+    ],
+    "steps": [
+      "Cook shrimp until pink, opaque and firm throughout.",
+      "Cool quinoa promptly and combine with cucumber and tomatoes.",
+      "Toss with cooked shrimp, oil, lime and parsley. Keep chilled if packing."
+    ],
+    "img": 29,
+    "type": "protein",
+    "tag": "Protein-focused"
+  },
+  {
+    "name": "Turkey meatball wholegrain pasta",
+    "diet": "omnivore",
+    "time": 35,
+    "kcal": 515,
+    "protein": 38,
+    "carbs": 57,
+    "fat": 15,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten",
+      "egg"
+    ],
+    "ingredients": [
+      "130 g lean ground turkey",
+      "\u00bd beaten egg",
+      "1 tbsp wholegrain breadcrumbs",
+      "1 cup cooked whole-wheat spaghetti",
+      "\u00bd cup plain crushed tomatoes",
+      "1 tsp olive oil; garlic and basil"
+    ],
+    "steps": [
+      "Mix turkey, egg and breadcrumbs; shape into small meatballs.",
+      "Cook meatballs in oil, add tomatoes, garlic and basil, and simmer until meatballs reach 74\u00b0C throughout.",
+      "Cook spaghetti following its package and serve with meatballs and sauce."
+    ],
+    "img": 30,
+    "type": "protein",
+    "tag": "Protein-focused"
+  },
+  {
+    "name": "Black bean & sweet potato chili",
+    "diet": "vegan",
+    "time": 30,
+    "kcal": 438,
+    "protein": 20,
+    "carbs": 67,
+    "fat": 10,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [],
+    "ingredients": [
+      "\u00be cup cooked black beans",
+      "1 small sweet potato, cubed",
+      "\u00be cup plain crushed tomatoes",
+      "\u00bd red pepper; \u00bd onion",
+      "1 tsp olive oil",
+      "Plain cumin, paprika and water as needed"
+    ],
+    "steps": [
+      "Soften chopped onion and pepper in oil.",
+      "Add sweet potato, tomatoes, spices and water to cover the potato. Simmer until tender.",
+      "Stir in beans and heat through. Season to taste."
+    ],
+    "img": 31,
+    "type": "plant",
+    "tag": "Plant-based"
+  },
+  {
+    "name": "Pineapple cottage cheese bowl",
+    "diet": "vegetarian",
+    "time": 5,
+    "kcal": 301,
+    "protein": 26,
+    "carbs": 29,
+    "fat": 9,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": [
+      "\u00be cup plain cottage cheese",
+      "\u00be cup pineapple pieces",
+      "1 tbsp pumpkin seeds"
+    ],
+    "steps": [
+      "Spoon cottage cheese into a bowl.",
+      "Add pineapple and pumpkin seeds. Keep cold until serving."
+    ],
+    "img": 32,
+    "type": "protein",
+    "tag": "Protein-focused"
+  },
+  {
+    "name": "Egg & avocado breakfast toast",
+    "diet": "vegetarian",
+    "time": 15,
+    "kcal": 454,
+    "protein": 22,
+    "carbs": 42,
+    "fat": 22,
+    "slots": [
+      "breakfast",
+      "lunch"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten",
+      "egg"
+    ],
+    "ingredients": [
+      "2 slices wholegrain wheat toast",
+      "2 large eggs",
+      "\u00bc avocado",
+      "1 small tomato",
+      "1 tsp olive oil; black pepper"
+    ],
+    "steps": [
+      "Toast bread, mash avocado and slice tomato.",
+      "Cook eggs in oil until fully set.",
+      "Spread toast with avocado, add tomato and eggs, and season with pepper."
+    ],
+    "img": 33,
+    "type": "protein",
+    "tag": "Protein-focused"
+  },
+  {
+    "name": "Mango chia pudding",
+    "diet": "vegan",
+    "time": 10,
+    "kcal": 368,
+    "protein": 12,
+    "carbs": 44,
+    "fat": 16,
+    "slots": [
+      "breakfast",
+      "snack"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "ingredients": [
+      "\u00be cup fortified soy milk",
+      "2 tbsp chia seeds",
+      "\u00be cup diced mango",
+      "1 tsp maple syrup (optional)"
+    ],
+    "steps": [
+      "Stir chia seeds into soy milk and refrigerate in a covered jar for at least 4 hours.",
+      "Stir again after the first 10 minutes to prevent clumps.",
+      "Top with mango; add maple syrup if desired. Keep refrigerated."
+    ],
+    "img": 34,
+    "type": "plant",
+    "tag": "Plant-based"
+  },
+  {
+    "name": "Mediterranean lentil quinoa salad",
+    "diet": "vegetarian",
+    "time": 15,
+    "kcal": 461,
+    "protein": 24,
+    "carbs": 53,
+    "fat": 17,
+    "slots": [
+      "lunch",
+      "dinner"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "ingredients": [
+      "\u00bd cup cooked lentils",
+      "\u00bd cup cooked quinoa",
+      "\u00bd cucumber; \u00bd cup cherry tomatoes",
+      "30 g feta",
+      "2 tsp olive oil",
+      "Lemon juice and chopped parsley"
+    ],
+    "steps": [
+      "Combine cooled cooked lentils and quinoa with chopped cucumber and tomatoes.",
+      "Crumble feta over the salad.",
+      "Dress with oil, lemon and parsley. Refrigerate promptly if packing."
+    ],
+    "img": 35,
+    "type": "protein",
+    "tag": "Protein-focused"
+  }
+]

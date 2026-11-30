@@ -1,0 +1,11 @@
+import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+const root=fileURLToPath(new URL('..',import.meta.url));
+const html=await readFile(root+'/app/index.html','utf8');
+const api=(await readFile(root+'/app/api.js','utf8')).replace('export async function api','async function api');
+const photo=(await readFile(root+'/app/food-atlas.png')).toString('base64');
+const worker=`const HTML=${JSON.stringify(html)};\nconst ATLAS=${JSON.stringify(photo)};\n${api}\nexport default {async fetch(request,env){const path=new URL(request.url).pathname;if(path.startsWith('/api/'))return api(request,env);if(path==='/assets/food-atlas.png'){const bytes=Uint8Array.from(atob(ATLAS),c=>c.charCodeAt(0));return new Response(bytes,{headers:{'Content-Type':'image/png','Cache-Control':'public,max-age=86400','X-Content-Type-Options':'nosniff'}})}if(path!=='/'&&path!=='/index.html')return new Response('Not found',{status:404});return new Response(HTML,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self'"}})}};`;
+await mkdir(root+'/worker',{recursive:true});await writeFile(root+'/worker/index.js',worker);
+await mkdir(root+'/dist/server',{recursive:true});await mkdir(root+'/dist/.openai',{recursive:true});
+await writeFile(root+'/dist/server/index.js',worker);await copyFile(root+'/.openai/hosting.json',root+'/dist/.openai/hosting.json');
+console.log('Built Stride & Nourish account app.');
